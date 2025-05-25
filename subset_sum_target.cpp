@@ -49,7 +49,7 @@ int main()
     for(ll i = 0;i<=n;i++)dp[i][0] = 1;
     for(ll i = 1;i<=n;i++)
     {
-        for(ll j = 1;j<=target;j++)
+        for(ll j = 0;j<=target;j++)
         {
             if(j<v[i])dp[i][j] = dp[i-1][j];
             else dp[i][j] = (dp[i-1][j] || dp[i-1][j-v[i]]);
