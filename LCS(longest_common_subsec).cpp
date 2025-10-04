@@ -65,6 +65,7 @@ string print_lcs(string s,string t)
 
 int main()
 {
+   // https://youtu.be/NFEYkO8Xxds?si=qf_lljT4750q9g0l
     IOS;
     // freopen("input.txt", "r", stdin);
     // freopen("output.txt", "w", stdout);
